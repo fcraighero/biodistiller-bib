@@ -1,0 +1,13 @@
+defaults:
+  - task: ncRNA
+  - ensemble: EnsRNA
+  - paths: default
+  - _self_
+
+seed: 42
+finetuned: 1
+splits: [train, validation, test]
+n_components: 1000
+batch_size: 100
+random_state: 42
+overwrite: false

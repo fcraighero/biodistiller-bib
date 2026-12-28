@@ -1,0 +1,11 @@
+defaults:
+  - default
+  - _self_
+
+dataset_name: "NoncodingRNAFamily"
+dataset_sname: "ncRNA"
+task_name: "multiclass"
+num_classes: 13
+max_len: 1022
+label_name: "label"
+modality: dna

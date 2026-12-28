@@ -1,0 +1,10 @@
+defaults:
+  - default
+  - _self_
+
+hydra:
+  job:
+    name: ${now:%Y%m%d%H%M%S}
+    chdir: True
+  run:
+    dir: ${paths.output_root}/${hydra:job.name}

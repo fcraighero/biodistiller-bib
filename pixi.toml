@@ -1,0 +1,74 @@
+[workspace]
+name = "biodistiller"
+version = "0.1.0"
+description = "Feature-split Pixi environments for the BIO-Distiller reproducibility package"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64"]
+
+[dependencies]
+python = "==3.10.19"
+
+[pypi-options]
+extra-index-urls = ["https://download.pytorch.org/whl/cu121"]
+index-strategy = "unsafe-best-match"
+
+[pypi-dependencies]
+lightning = "==2.5.6"
+numpy = "==1.26.4"
+pandas = "==2.3.3"
+pyprojroot = "==0.3.0"
+scipy = "==1.15.3"
+torch = "==2.3.0"
+torchmetrics = "==1.8.2"
+torchtext = "==0.18.0"
+torchvision = "==0.18.0"
+tqdm = "==4.67.1"
+
+[feature.biod.pypi-dependencies]
+gdown = "==6.1.0"
+biodistiller = { path = ".", editable = true }
+biopython = "==1.86"
+datasets = "==4.4.1"
+genomic-benchmarks = "==0.0.9"
+hydra-core = "==1.3.2"
+hydra-zen = "==0.16.0"
+omegaconf = "==2.3.0"
+pyarrow = "==22.0.0"
+python-dotenv = "==1.2.1"
+scikit-learn = "==1.6.1"
+
+[feature.fms.pypi-dependencies]
+accelerate = "==1.12.0"
+chanfig = "==0.0.112"
+danling = "==0.3.13"
+huggingface-hub = "==0.36.0"
+multimolecule = "==0.0.8"
+tokenizers = "==0.22.1"
+transformers = "==4.57.2"
+
+[feature.figures.pypi-dependencies]
+deepsig = "==1.2.8"
+dinuc-shuf = "==0.1.0b1"
+joblib = "==1.5.2"
+marsilea = "==0.5.8"
+matplotlib = "==3.10.8"
+memelite = "==0.2.0"
+openpyxl = "==3.1.5"
+plotly = "==6.6.0"
+scikit-posthocs = "==0.12.0"
+seaborn = "==0.13.2"
+tangermeme = "==1.0.3"
+tyro = "==1.0.13"
+ultraplot = "==2.0.1"
+
+[feature.testing.pypi-dependencies]
+mypy = "*"
+pytest = "*"
+ruff = "==0.14.13"
+
+[environments]
+biod = { features = ["biod"], solve-group = "biod" }
+fms = { features = ["fms"], solve-group = "biod" }
+figures = { features = ["biod", "figures"], solve-group = "biod" }
+testing = { features = ["biod", "testing"], solve-group = "biod" }
+full = { features = ["biod", "fms", "figures", "testing"], solve-group = "biod" }

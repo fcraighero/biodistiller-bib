@@ -1,0 +1,15 @@
+dataset_name: ???
+dataset_sname: ???
+task_name: ???
+label_name: label
+max_len: ???
+batch_size: 32
+min_length: 100
+tokens: nucleotides
+use_weighted_sampler: false
+train_val_split: [0.9, 0.1]
+modality: rna
+num_classes: null
+rcomplement: false
+seed: ${seed}
+paths: ${paths}

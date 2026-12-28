@@ -1,0 +1,6 @@
+lr: 5e-4
+weight_decay: 1e-2
+task_name: ${task.task_name}
+num_classes: ${task.num_classes}
+bucket_limits: null
+loss_name: null

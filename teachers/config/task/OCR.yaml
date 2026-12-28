@@ -1,0 +1,12 @@
+defaults:
+  - default
+  - _self_
+
+dataset_name: "HumanOCREnsembl"
+dataset_sname: "OCR"
+task_name: "multiclass"
+num_classes: 2
+max_len: 1022
+label_name: "label"
+modality: dna
+rcomplement: True

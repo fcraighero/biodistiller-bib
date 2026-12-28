@@ -1,0 +1,12 @@
+defaults:
+  - default
+  - _self_
+
+dataset_name: "HumanEnhancersEnsembl"
+dataset_sname: "Enhancers"
+task_name: "multiclass"
+num_classes: 2
+max_len: 1022
+label_name: "label"
+modality: dna
+rcomplement: True

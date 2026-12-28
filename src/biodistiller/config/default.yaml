@@ -1,0 +1,24 @@
+defaults:
+  - module: baseline
+  - model: baselinecnn
+  - task: ncRNA
+  - paths: default
+  - _self_
+
+seed: 42
+
+# Training length. `python -m biodistiller.train.launch` always sets max_epochs, from --epochs
+# (default 100). These nulls apply only when biodistiller.train.runner is called directly:
+#   max_epochs: null -> Lightning's own default (1000); early stopping (patience 20) ends the run.
+#   lr_t_max:   null -> the cosine schedule spans max_epochs, or 100 epochs if that is null too.
+trainer:
+  max_epochs: null
+  lr_t_max: null
+
+# Distillation, off by default. launch fills this in from --teacher and --loss:
+#   fm_names -> [<teacher>_<seed>_1], the teacher output to read
+#   losses   -> one kdist/ config per loss term, e.g. +kdist@kd.losses.kd=kd
+kd:
+  fm_names: null
+  loss_agg: sum
+  losses: {}

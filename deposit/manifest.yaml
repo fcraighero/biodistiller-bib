@@ -1,0 +1,56 @@
+zenodo:
+  figures: null
+  checkpoints: null
+
+figures:
+  run_tables.tar.gz:
+    to: data/analysis/results
+    sha256: 8ee957eae32b4ca9c90a79e08955b3fe97e8f675d9e11dffc5c6919328e1c16d
+  pwms_acgt.tar.gz:
+    to: data/pwms_acgt
+    sha256: 1c512c999797015b08558e3d4d0d399ab89d3858cc880e05075c90cf299abfb3
+  frozen_tables.tar.gz:
+    to: data/tables
+    sha256: 15ed4cf4dd9dc386c8126845c5e158d58afa22ed89b4828f135545f239bfed78
+  analysis.tar.gz:
+    to: data/analysis
+    sha256: f296cf6393ea12ec4155a6bebe9519712512da7f423589c2242c48822f15c732
+  figure_inputs.tar.gz:
+    to: data/figure_inputs
+    sha256: 8b200416342b10b764a4834f2a58500e53f5698e54cd626f952c00ed894d7cd0
+
+checkpoints:
+  student_runs_cnn_ncRNA.tar.gz: 15b4b5e7a311c7519c7514d0c46b747e7d63e44c63841f956fe9a8b754178a72
+  student_runs_cnn_Enhancers.tar.gz: 1efa1708c38a41179278f4e04b73910aaf4bfe1076e2c00ef05b62291e90ea41
+  student_runs_cnn_OCR.tar.gz: d21503c2d67173df9ecd50306e2ef462ac27449c72d1115a977a3a2c16950072
+  student_runs_cnn_APA.tar.gz: 46053e52266474a03000e1c5f5ab396da7316a5abefb213861ca1e6b65a513ed
+  student_runs_cnn_Subcell.tar.gz: b1c4221997c37c13db31316a44106fe2f52868348beee53ac505294fe3483cf9
+  student_runs_cnn_MRL.tar.gz: ec00fd224a47fd0643f38e009cad578b2ba6e0489abeedb8710ca397ccbeb7af
+  student_runs_explainn_ncRNA.tar.gz: 7b83de3f512db3ef5fbd6c1a888e4aee9a5c02968e37aa637f3f696c937f36f8
+  student_runs_explainn_Enhancers.tar.gz: d219db97dbc6431b2084e441045850dd249d3f8d01e969c7dd32465f2f9e041a
+  student_runs_explainn_OCR.tar.gz: bac624e1f408d795bc4a69b89cdcc560803fd14d98e764dad4927a79c7d79e0d
+  student_runs_explainn_APA.tar.gz: 87e2ef25ca2eb8879ba76cbb7eedf119d8e33ed34b5b4aa2b51b3e8a0dae3666
+  student_runs_explainn_Subcell.tar.gz: 99063c8c2e3c1460f95918cdffd60823865c17266c0d84b8ef2c46269ef9f3c0
+  student_runs_explainn_MRL.tar.gz: de94fb017d0451fa870ab8d3edf90eca72667ed7350c21b0a07db24670f74c2e
+
+motifs:
+  https://jaspar.elixir.no/download/data/2024/CORE/JASPAR2024_CORE_vertebrates_non-redundant_pfms_meme.txt: dd494278d356a4e170908c74d6d8eb746a2c7504d6210cd51017141f21a65b18
+  https://hocomoco11.autosome.org/final_bundle/hocomoco11/core/HUMAN/mono/HOCOMOCOv11_core_HUMAN_mono_meme_format.meme: 35e21832b3c892ebe24e8620c86d7aff3a91cc4c73b036f24a4492efc9a35c7e
+
+meme:
+  url: https://meme-suite.org/meme/meme-software/Databases/motifs/motif_databases.12.26.tgz
+  sha256: 0d79291a105fe74bc3b522fd46dc01cfa206fc6f57c830801cad43d4f22cd198
+  members:
+    motif_databases/MIRBASE/22/Homo_sapiens_hsa.meme: 9f4953545fb82a756f337cbf553b0572cbc5b970c7533ddd881212b59c8978dc
+    motif_databases/RNA/Ray2013_rbp_Homo_sapiens.meme: 8333c30cf593cedc01ba3bf3198c3a68f8bf57761e5d2b7b9f0b9a0d5c7dc0b7
+
+datasets:
+  human_enhancers_ensembl:
+    url: https://zenodo.org/api/records/16605299/files/human_enhancers_ensembl_v0.zip/content
+    sha256: 9e7f982745fc93b3567332803792def81aa4f95644bac6171e77877c7d420977
+  human_ocr_ensembl:
+    url: https://zenodo.org/api/records/16605299/files/human_ocr_ensembl_v0.zip/content
+    sha256: b5e107c51f4700ad897ee663b2b11fdac6e3da6afd69dbe94c8135c4496914cc
+  subcell:
+    url: https://raw.githubusercontent.com/TerminatorJ/DeepLocRNA/053a481f39317764a57eef6d0939cadbaffaeb31/DeepLocRNA/data/allRNA/allRNA_all_human_data_seq_mergedm3locall2_deduplicated2_filtermilnc.fasta
+    sha256: 1e95ad0430202b840c99cae1eb8b3053d94d09bd4785703fab4722d009151217

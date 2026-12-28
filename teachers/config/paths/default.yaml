@@ -1,0 +1,6 @@
+data_root: ${oc.env:BIOD_DATA_ROOT,data}
+output_root: ${oc.env:BIOD_OUTPUT_ROOT,outputs}
+fm_checkpoint_root: ${oc.env:BIOD_FM_CHECKPOINT_ROOT,${paths.output_root}/fm_checkpoints}
+fm_prediction_root: ${oc.env:BIOD_FM_PREDICTION_ROOT,${paths.output_root}/fm_predictions}
+fm_performance_root: ${oc.env:BIOD_FM_PERFORMANCE_ROOT,${paths.output_root}/fm_performance}
+analysis_output_root: ${oc.env:BIOD_ANALYSIS_OUTPUT_ROOT,${paths.output_root}/analysis}

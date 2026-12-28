@@ -1,0 +1,122 @@
+{
+  "HumanEnhancersEnsembl/dna/test.csv": {
+    "rows": 29469,
+    "sha256": "0dfd84efb043b680423aaf0c7c1b06257b7586f60a1ff978ea95ec4417e7c3c5"
+  },
+  "HumanEnhancersEnsembl/dna/train.csv": {
+    "rows": 77551,
+    "sha256": "2f44de126be507f896a2d31547d261e079f4546289445ea311d56540b75d49b1"
+  },
+  "HumanEnhancersEnsembl/dna/val.csv": {
+    "rows": 10948,
+    "sha256": "35ca8c4b4705722fbd0d27344910d8c6518a330584a008ae50f0be18fdb002ad"
+  },
+  "HumanOCREnsembl/dna/test.csv": {
+    "rows": 34952,
+    "sha256": "8dab19e5829854f00e2d57c4280b847847a7b57e9efdc53edb7d43b5e441271c"
+  },
+  "HumanOCREnsembl/dna/train.csv": {
+    "rows": 125823,
+    "sha256": "5a21fe35b7efde624a69aa4abcf088d65f870dc09e7ea3c1ce5f2b09a1cd4032"
+  },
+  "HumanOCREnsembl/dna/val.csv": {
+    "rows": 13981,
+    "sha256": "1a43f7b04f1b8b3c446665cf351cb62d42b36a02ec4aa2169a28f7daa7ab6c44"
+  },
+  "Isoform/dna/test.csv": {
+    "rows": 49755,
+    "sha256": "68410876324a03d28a11d72d2ebed1da66153c039b44792592a4aeb5c12985ea"
+  },
+  "Isoform/dna/train.csv": {
+    "rows": 145463,
+    "sha256": "dc027694118af9c90db3fccb7fdec8a9e02e7287fabd0b9b489cd2f81d45dd05"
+  },
+  "Isoform/dna/val.csv": {
+    "rows": 33170,
+    "sha256": "968cc990c5f7303a6f8160ebb5295648150800754b274d6f5b12db38a44d7349"
+  },
+  "Isoform/rna/test.csv": {
+    "rows": 49755,
+    "sha256": "68410876324a03d28a11d72d2ebed1da66153c039b44792592a4aeb5c12985ea"
+  },
+  "Isoform/rna/train.csv": {
+    "rows": 145463,
+    "sha256": "dc027694118af9c90db3fccb7fdec8a9e02e7287fabd0b9b489cd2f81d45dd05"
+  },
+  "Isoform/rna/val.csv": {
+    "rows": 33170,
+    "sha256": "968cc990c5f7303a6f8160ebb5295648150800754b274d6f5b12db38a44d7349"
+  },
+  "MeanRibosomeLoading/dna/test.csv": {
+    "rows": 7600,
+    "sha256": "4a6cfed77cf2047bd709816c44848a620f2f1c0d87b31e9a73464cd2e90a1e78"
+  },
+  "MeanRibosomeLoading/dna/train.csv": {
+    "rows": 76319,
+    "sha256": "8979451b48ffcd182e916b78354b43b78eae024cb0b2d97c6a0866d5460e4938"
+  },
+  "MeanRibosomeLoading/dna/val.csv": {
+    "rows": 7600,
+    "sha256": "50afe41781e8f317334b64e0ed175053300e916b504683ccf41cf12636e80c23"
+  },
+  "MeanRibosomeLoading/rna/test.csv": {
+    "rows": 7600,
+    "sha256": "4a6cfed77cf2047bd709816c44848a620f2f1c0d87b31e9a73464cd2e90a1e78"
+  },
+  "MeanRibosomeLoading/rna/train.csv": {
+    "rows": 76319,
+    "sha256": "8979451b48ffcd182e916b78354b43b78eae024cb0b2d97c6a0866d5460e4938"
+  },
+  "MeanRibosomeLoading/rna/val.csv": {
+    "rows": 7600,
+    "sha256": "50afe41781e8f317334b64e0ed175053300e916b504683ccf41cf12636e80c23"
+  },
+  "NoncodingRNAFamily/dna/test.csv": {
+    "rows": 2599,
+    "sha256": "7b02feb3767c922972866dfbe9ae248c01018ac30781e67092bdcdb8ddf71900"
+  },
+  "NoncodingRNAFamily/dna/train.csv": {
+    "rows": 5360,
+    "sha256": "467ca8aabe25fc3561d69018abdb7e0fee2fce09721a8460fd1877f749f9d0c1"
+  },
+  "NoncodingRNAFamily/dna/val.csv": {
+    "rows": 612,
+    "sha256": "da6679cadd98c8edf47c0485bbc73ea876b63b34a29472de0e4906d9c2cb4303"
+  },
+  "NoncodingRNAFamily/rna/test.csv": {
+    "rows": 2599,
+    "sha256": "7b02feb3767c922972866dfbe9ae248c01018ac30781e67092bdcdb8ddf71900"
+  },
+  "NoncodingRNAFamily/rna/train.csv": {
+    "rows": 5360,
+    "sha256": "467ca8aabe25fc3561d69018abdb7e0fee2fce09721a8460fd1877f749f9d0c1"
+  },
+  "NoncodingRNAFamily/rna/val.csv": {
+    "rows": 612,
+    "sha256": "da6679cadd98c8edf47c0485bbc73ea876b63b34a29472de0e4906d9c2cb4303"
+  },
+  "SubcellularLocalization/dna/test.csv": {
+    "rows": 513,
+    "sha256": "13d4b28390821715419c05de45ced01ae6b0c85a2dd2ac0f47227befbaff6a3e"
+  },
+  "SubcellularLocalization/dna/train.csv": {
+    "rows": 4155,
+    "sha256": "d4b5cced920817609afad0dd6ae923e1847635136bdf2dbb4c357d7d4d632efe"
+  },
+  "SubcellularLocalization/dna/val.csv": {
+    "rows": 462,
+    "sha256": "677b70caf1df10192498514d1b593ecbb31607183454b40c703dbdc9dee00a0c"
+  },
+  "SubcellularLocalization/rna/test.csv": {
+    "rows": 513,
+    "sha256": "6a80f6c27e60002089e0171a42501f27ecb73ddc51cf9d1c90afe1c2e6fc9634"
+  },
+  "SubcellularLocalization/rna/train.csv": {
+    "rows": 4155,
+    "sha256": "39e296a94d2985e582cf7e9e8c918b7043f27dded6efc43ee010cfccc47b1fd5"
+  },
+  "SubcellularLocalization/rna/val.csv": {
+    "rows": 462,
+    "sha256": "0c9691f9b7e419613a0256a723434f13f5e48589c637938e1fbf53fb1a33f1d8"
+  }
+}

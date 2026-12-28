@@ -1,0 +1,11 @@
+defaults:
+  - default
+  - _self_
+
+dataset_name: "Isoform"
+dataset_sname: "APA"
+task_name: "regression"
+num_classes: 1
+max_len: 1022
+label_name: "proximal_isoform_proportion"
+modality: dna

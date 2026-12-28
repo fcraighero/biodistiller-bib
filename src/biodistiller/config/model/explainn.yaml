@@ -1,0 +1,8 @@
+defaults:
+  - default
+  - _self_
+
+_target_: biodistiller.models.explainn.ExplaiNN
+
+name: explainn
+num_cnns: 64

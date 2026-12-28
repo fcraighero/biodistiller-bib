@@ -1,0 +1,11 @@
+defaults:
+  - default
+  - _self_
+
+dataset_name: "MeanRibosomeLoading"
+dataset_sname: "MRL"
+task_name: "regression"
+num_classes: 1
+max_len: 1022
+label_name: "label"
+modality: dna

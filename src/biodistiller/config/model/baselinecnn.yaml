@@ -1,0 +1,14 @@
+defaults:
+  - default
+  - _self_
+
+_target_: biodistiller.models.baseline.baselineCNN
+
+name: cnn
+first_channels: 256
+first_activation: exp
+kernel_sizes: [12, 12, 12]
+n_channels: [128, 64, 32]
+dropout: 0.0
+n_positional_pools: 1
+dilations: [1, 2, 4]

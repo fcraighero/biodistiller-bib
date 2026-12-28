@@ -1,0 +1,5 @@
+num_classes: ${task.num_classes}
+task_name: ${task.task_name}
+vocab_size: 6
+seed: ${seed}
+embedding_dim: 32

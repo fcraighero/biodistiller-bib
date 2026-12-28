@@ -1,0 +1,8 @@
+defaults:
+  - default
+  - _self_
+
+_target_: biodistiller.kd.kd_losses.ResponseKD
+
+name: kd
+temperature: 4.0

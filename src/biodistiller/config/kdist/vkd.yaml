@@ -1,0 +1,7 @@
+defaults:
+  - default
+  - _self_
+
+_target_: biodistiller.kd.kd_losses.VKD
+
+name: vkd

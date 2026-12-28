@@ -1,0 +1,10 @@
+defaults:
+  - default
+  - _self_
+
+dataset_name: "SubcellularLocalization"
+dataset_sname: "Subcell"
+task_name: "multilabel"
+num_classes: 9
+max_len: 1022
+label_name: "label"
